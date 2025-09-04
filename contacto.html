@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Portafolio de Gamer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <img src="games.jpeg" alt="banner-gamer" width="100%" height="300px">
+        <h1>Portafolio de Alejandro muñoz</h1>
+        <h2>Jugador Profesional e ingeniero de sistemas</h2>
+    </header>
+
+    <nav class="barra-navegacion">
+        <a href="index.html">Inicio</a>
+        <a href="clips.html">Clips destacados</a>
+        <a href="contacto.html">Contacto para colaboraciones</a>
+    </nav>
+
+    <section>
+        <article>
+            <h3>Contacto para Colaboraciones</h3>
+            <p>¿Interesado en una colaboración, patrocinio o simplemente quieres saludar? ¡Llena el siguiente formulario y me pondré en contacto contigo lo antes posible!</p>
+
+            <form action="#" method="POST">
+                <label for="nombre">Nombre:</label><br>
+                <input type="text" id="nombre" name="nombre" required><br><br>
+
+                <label for="email">Correo electrónico:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="asunto">Asunto:</label><br>
+                <input type="text" id="asunto" name="asunto" required><br><br>
+
+                <label for="mensaje">Mensaje:</label><br>
+                <textarea id="mensaje" name="mensaje" rows="6" required></textarea><br><br>
+
+                <div class="boton-derecha">
+                    <input type="submit" value="Enviar Mensaje">
+                </div>
+            </form>
+        </article>
+    </section>
+    
+    <footer>
+        <h3>
+            <marquee behavior="alternate" direction="right">
+                ¡Nos vemos en el campo de batalla!
+            </marquee>
+        </h3>
+    </footer>
+</body>
+</html>
